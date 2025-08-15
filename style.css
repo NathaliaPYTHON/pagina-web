@@ -1,0 +1,18 @@
+h1 {color:red;text-align: center; font-size: 35px;}
+body{background-color:rgb(247, 160, 221) ;font-family: Georgia, 'Times New Roman', Times, serif;}
+img {width: 210px;margin-left: 100px;}
+ 
+.cuadro-boton {
+    background-color: #ff00f2; /* azul oscuro */
+    padding: 10px;
+    display: inline-block;
+    border-radius: 4px; /* opcional: bordes redondeados */
+}
+.boton {
+    color: rgba(255, 9, 235, 0.884);
+    text-decoration: none;
+    background-color: #000000;
+    padding: 10px 10px;
+    border-radius: 2px;
+    display: inline-block;
+}
